@@ -1,0 +1,17 @@
+messages:
+  console: "[AntiDupe] Prevented rail/carpet dupe by %player% at %x%, %y%, %z% - Slime blocks destroyed"
+  broadcast: "&c[AntiDupe] &eDupe attempt by &c%player% &eat &c%x%, %y%, %z% &e- Prevented!"
+  timestamp-format: "HH:mm dd.MM.yyyy"
+  timezone: "Europe/Berlin"
+
+settings:
+  broadcast-enabled: true
+  broadcast-to-all: false
+  broadcast-permission: "antidupe.notify"
+  log-to-file: true
+
+# Punishment command (optional) - WARNING: Not recommended for permanent bans!
+# The detected player is the NEAREST player, not necessarily the one who triggered the dupe.
+punishment:
+  enabled: false
+  command: "ban %player% Duping"

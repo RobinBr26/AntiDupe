@@ -1,0 +1,20 @@
+name: AntiDupe
+version: '${version}'
+main: de.robinbr26.antidupe.AntiDupe
+api-version: '1.21'
+author: RobinBr26
+description: Prevents rail and carpet duplication using slime blocks and pistons
+
+permissions:
+  antidupe.notify:
+    description: Receive notifications when dupe attempts are blocked
+    default: op
+  antidupe.reload:
+    description: Reload the plugin configuration
+    default: op
+
+commands:
+  antidupe:
+    description: AntiDupe admin commands
+    usage: /<command> reload
+    permission: antidupe.reload
